@@ -23,4 +23,7 @@ document.getElementById("registerForm").addEventListener("submit", function(even
     message.style.color = "green";
     message.textContent = "Registration Successful!";
     console.log("This is dev branch")
+    console.log("hdbcxbckjcbjkbkjxb ")
+    console.log("hdbcxbckjcbjkbkjxb ")
+
 });
